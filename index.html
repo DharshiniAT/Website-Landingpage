@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
+    <!-- Bootstrap JS bundle CDN (includes Popper) -->
+    <!-- Bootstrap CSS CDN -->
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body class="">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+
+    <header class=" top bg-white fixed-top w-100 overflow-hidden ">
+        <div class="fixed-top"></div>
+        <section class="">
+            <div class=" d-md-flex  ">
+                <div class="d-md-flex w-100">
+                    <img src="img/logo.jpg" height="70" width="100">
+
+                    <p class="l pt-4">L&T Technology Services
+                    <p>
+                </div>
+                <div class="w-100  d-md-flex justify-content-end gap-5 p-1">
+                    <div class=" d-md-flex justify-content-between ">
+                        <i class=" glass p-5 pt-1 fa-solid fa-magnifying-glass gap-5 "></i>
+                        <p class="  text-info-emphasis ">info@IIT.com</p>
+                    </div>
+                    <!-- sm, lg, md ,xl -->
+                    <div class="ps-5">
+                        <div class=" d-md-flex gap-1 pt-2">
+                            <img class="uk flag" src="img/uk.svg" height="30" width="40">
+                            <img class="jp flag border border-1 bg-black" src="img/jp.png" height="30" width="40">
+                            <img class="is flag" src="img/isrel.png" height="28" width="40">
+                            <img class="ger flag" src="img/ger.jpeg" height="28" width="40">
+                            <button class=" button justify-content-around   w-100">contact address</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <nav>
+                <div class="d-md-flex justify-content-end gap-2 p-1">
+                    <div class="dropdown">
+                        <button class="btn btn-secondary dropdown-toggle overflow-hidden" type="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            INDUSTRY
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Transportation</a></li>
+                            <li><a class="dropdown-item" href="#">Industrial Products</a></li>
+                            <li><a class="dropdown-item" href="#">Plant Engineering</a></li>
+                            <li><a class="dropdown-item" href="#">Semiconductor</a></li>
+                            <li><a class="dropdown-item" href="#">Media & Entertainment</a></li>
+                            <li><a class="dropdown-item" href="#">Home appliances</a></li>
+                            <li><a class="dropdown-item" href="#">Medical institutions</a></li>
+                            <li><a class="dropdown-item" href="#">Communication</a></li>
+                            <li><a class="dropdown-item" href="#">Oil and Gas</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <button class="btn btn-secondary dropdown-toggle overflow-hidden" type="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            SERVICES
+                        </button>
+                        <!-- <ul>
+                            <li><a class="dropdown-item" href="#">Transportation</a></li>
+                            <li><a class="dropdown-item" href="#">Industrial Products</a></li>
+                            <li><a class="dropdown-item" href="#">Plant Engineering</a></li>
+                            <li><a class="dropdown-item" href="#">Semiconductor</a></li>
+                            <li><a class="dropdown-item" href="#">Media & Entertainment</a></li>
+                            <li><a class="dropdown-item" href="#">Home appliances</a></li>
+                            <li><a class="dropdown-item" href="#">Medical institutions</a></li>
+                            <li><a class="dropdown-item" href="#">Communication</a></li>
+                            <li><a class="dropdown-item" href="#">Oil and Gas</a></li>
+                        </ul> -->
+                    </div>
+
+
+
+                    <div class="dropdown">
+                        <button class="btn btn-secondary dropdown-toggle overflow-hidden" type="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            SOLUTIONS
+                        </button>
+                        <!-- <ul>
+                        <li><a class="dropdown-item" href="#">Transportation</a></li>
+                        <li><a class="dropdown-item" href="#">Industrial Products</a></li>
+                        <li><a class="dropdown-item" href="#">Plant Engineering</a></li>
+                        <li><a class="dropdown-item" href="#">Semiconductor</a></li>
+                        <li><a class="dropdown-item" href="#">Media & Entertainment</a></li>
+                        <li><a class="dropdown-item" href="#">Home appliances</a></li>
+                        <li><a class="dropdown-item" href="#">Medical institutions</a></li>
+                        <li><a class="dropdown-item" href="#">Communication</a></li>
+                        <li><a class="dropdown-item" href="#">Oil and Gas</a></li>
+                    </ul> -->
+
+                    </div>
+                    <div class="dropdown">
+                        <button class="btn btn-secondary dropdown-toggle overflow-hidden" type="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            DETAILS
+                        </button>
+                        <!-- <ul>
+                        <li><a class="dropdown-item" href="#">Transportation</a></li>
+                        <li><a class="dropdown-item" href="#">Industrial Products</a></li>
+                        <li><a class="dropdown-item" href="#">Plant Engineering</a></li>
+                        <li><a class="dropdown-item" href="#">Semiconductor</a></li>
+                        <li><a class="dropdown-item" href="#">Media & Entertainment</a></li>
+                        <li><a class="dropdown-item" href="#">Home appliances</a></li>
+                        <li><a class="dropdown-item" href="#">Medical institutions</a></li>
+                        <li><a class="dropdown-item" href="#">Communication</a></li>
+                        <li><a class="dropdown-item" href="#">Oil and Gas</a></li>
+                    </ul> -->
+                    </div>
+
+                </div>
+            </nav>
+        </section>
+
+
+    </header>
+
+    <section>
+        <div class="">
+            <div class="frist position-relative">
+                <video class="w-100" height="750" width="1800" autoplay loop muted draggable="false">
+                    <source src="img/5680034-hd_1920_1080_24fps.mp4">
+                    </source>
+                </video>
+            </div>
+
+            <div class="sec position-absolute top-50 ">
+                <div>
+                    <i class="fa-solid fa-quote-left" style="color: #f77902; font-size: 50px; "></i>
+                    <h1 class="overflow-hidden p-2 text-uppercase " style="color:white;">visualization</h1>
+
+                </div>
+                <div class="do">
+                    <i class="fa-solid fa-quote-right" ps-5 style="color: #fc9403; font-size: 50px ; "></i>
+                </div>
+
+
+                <div>
+                    <button
+                        class="but text-uppercase rounded-end-3 rounded-start-3 w-50 bg-warning text-white overflow-hidden p-1"><span>more
+                            to
+                            learn</span> </button>
+                </div>
+            </div>
+
+            <div class="con text-capitalize  text-dark ">
+
+                <p><i class="fa-solid fa-user " style="color: #0c0d0d;"></i>LTTS' track record in <br>agility,
+                    innovation
+                    <br>and collaboration
+                </p>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container d-md-flex justify-content-between text-capitalize">
+            <div class="con1 text-align-center ">
+                <p>Industrial Products</p>
+                <p style="color: navy; font-weight: 500; font-size: 30px;"> Welding in hazardous<br> or remote locations
+                </p>
+                <p> World-class autonomous welding robot</p>
+                <button class="ll"><span>LLTG Methodology</span></button>
+            </div>
+
+
+            <div class="im">
+                <img class="h" src="img/1.png" height="200" width="500">
+            </div>
+        </div>
+    </section>
+    <section class="p-5">
+        <div class="im1 d-md-flex justify-content-between p-5 text-capitalize">
+            <div class="im2">
+                <img class="h" src="img/2.png" height="200" width="500">
+            </div>
+            <div class="im3">
+                <div class="cont text-align-center">
+                    <p>medical devices</p>
+                    <p style="color: navy; font-weight: 500; font-size: 30px;">New types of products<br> from concept to
+                        commercialization</p>
+                    <p>The world's first 40 ATM rated angioplasty device</p>
+                    <button class="ll"><span>LLTG Methodology</span></button>
+                </div>
+
+
+
+            </div>
+
+        </div>
+    </section>
+    <section class="">
+        <div class="text-capitalize d-md-flex justify-content-between text-align-center p-5">
+
+            <div>
+                <p> transportation</p>
+                <p style="color: navy; font-weight: 500; font-size: 30px;"> Efforts to commercialize electric aircraft
+                </p>
+                <p> Next-generation propulsion system with 50% improved efficiency</p>
+                <button class="ll"><span>LLTG Methodology</span></button>
+            </div>
+
+            <div class="">
+                <img class="h overflow-hidden d-inline-block" src="img/3.png" height="200" width="500">
+            </div>
+
+        </div>
+    </section>
+    <section>
+        <div class="d-md-flex justify-content-between  p-5">
+            <div class="">
+                <img class="h" src="img/4.png" height="300" width="500">
+
+            </div>
+            <div class="text-capitalize justify-content-around text-align-center p-5">
+                <p> Plant Engineering</p>
+                <p style="color: navy; font-weight: 500; font-size: 30px;">Assembly line automation<br> using
+                    vision-guided
+                    robots</p>
+                <p>140% increase in productivity</p>
+                <button class="ll"><span>LLTG Methodology</span></button>
+            </div>
+
+        </div>
+    </section>
+    <section class=" w-100">
+
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="position-relative">
+                        <img class="d" src="img/andrea-de-santis-zwd435-ewb4-unsplash.jpg" class="d-block "
+                            style="height:600px;  width: 1400px; object-fit:fill;" alt="...">
+
+                    </div>
+                    <!-- <div class="k position-absolute text-white bg-info top-50">
+                        <p> L&T Technology Services (LTTS) is a global<br> leader in Engineering and R&D (ER&D)
+                            services, <br>providing end-to-end solutions
+                            from<br> concept to product lifecycle.</p>
+                    </div> -->
+                </div>
+                <div class="carousel-item">
+                    <img class="d" src="img/austin-poon-JO_S6ewBqAk-unsplash.jpg" class="d-block "
+                        style="height:600px; width: 1400px; object-fit:fill;" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img class="d" src="img/clay-banks-b5S4FrJb7yQ-unsplash.jpg" class="d-block "
+                        style="height:600px; width: 1400px; object-fit:fill;" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <section>
+        <div class=" text-uppercase d-md-flex  justify-content-around p-5">
+            <div class=" d ">
+                <p class="p-1"> Digital engineering<br> that transcends<br> possibility</p>
+            </div>
+            <div class="justify-content-end">
+                <img class="h" src="img/im1.png">
+                <p style="color: navy; font-weight:700; font-size:40px;">nBoN</p>
+                <p class="text-capitalize"> A revolutionary, platform-independent,<br> lightweight, and low-memory
+                    NB-IoT <br>device protocol
+                    stack
+                </p>
+                <button class="ll">Details</button>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class=" ani d-md-flex justify-content-around text-align-center overflow-hidden">
+            <img class="overflow-hidden" src="img/images-removebg-preview copy.png ">
+        </div>
+    </section>
+    <section>
+        <div class="d-md-flex justify-content-around">
+            <div class="text-capitalize p-5">
+                <img class="h" src="img/im2.png">
+                <p style="color: navy; font-weight:700; font-size:40px;">AiKno TM</p>
+                <p>RPA reduces maintenance <br>time by 30% and costs by 25%</p>
+                <button class="ll">Details</button>
+
+            </div>
+            <div class="text-capitalize p-5">
+                <img class="h" src="img/im3.png">
+                <p style="color: navy; font-weight:700; font-size:40px;"> iBEMS</p>
+                <p> Building a Smart Campus with<br> iBMS with 100+ Smart Functions</p>
+                <button class="ll">Details</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="">
+        <div class="p-4">
+            <p style="color:black; font-weight:700; font-size:50px;">LTTS Latest News</p>
+        </div>
+        <div class="d-md-flex justify-content-between p-5">
+            <div class="">
+                <p style="color: navy; font-weight:700; font-size:40px;">POV</p>
+            </div>
+            <div>
+                <img class="h" src="img/latest-ltts-image-1-1.png" height="200" width="500">
+
+            </div>
+            <div class="  ps-5">
+                <p style="color: navy; font-weight:700; font-size:30px;"> OTT Services: New Business Models for<br>
+                    Sticks, Boxes, and Apps</p>
+                <p> OTT services deployed over the internet eliminate the need for<br> fiber optic or cable connections,
+                    enabling services to be<br>
+                    delivered over unmanned open networks.</p>
+                <button class="ll">Download Our POV</button>
+
+            </div>
+        </div>
+
+    </section>
+    <section>
+        <div class=" text-capitalize d-md-flex justify-content-between p-5">
+            <div>
+                <p style="color: navy; font-weight:700; font-size:30px;">How to Build a Paperless Factory: A<br> Guide
+                    to "Smart Manufacturing"</p>
+                <p> While improved connectivity has evolved the way<br> manufacturers share information, paper still
+                    plays a
+                    vital role<br>especially in stores.
+                </p>
+                <button class="ll">Details</button>
+            </div>
+            <div>
+                <img class="h" src="img/6.png" height="200" width="500">
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="text-capitalize d-md-flex justify-content-between p-5">
+            <div>
+                <img class="h" src="img/5.png" height="200" width="500">
+            </div>
+            <div>
+                <p style="color: navy; font-weight:700; font-size:30px;">LTTS Pioneering Global Megatrends</p>
+                <p>LTTS plans to incorporate its in-house developed ADAS into electric<br> vehicle prototypes
+                    incorporating autonomous vehicle
+                    technology</p>
+                <button class="ll">Details</button>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-warning w-100">
+        <section>
+            <form>
+                <div class="p-5 fs-5  text-uppercase  d-md-flex justify-content-around overflow-y-hidden">
+                    <p>Are you ready for tomorrow's engineering?</p>
+                </div>
+                <div class=" dr  d-md-flex justify-content-between gap-5 p-1 w-100">
+                    <!-- <label class="p-1" for="name" class="label-control ">Frist Name</label> -->
+                    <input class=" outline-0  bg-warning p-1 w-50  border border-top-0 border-end-0 border-start-0"
+                        type="text" class="form-control" id="name" placeholder="fristname*">
+                    <!-- <label class="p-1" for="name" class="label-control ">Last Name</label> -->
+                    <input class="bg-warning p-1 w-50 border border-top-0 border-end-0 border-start-0" type="text"
+                        class="form-control" id="name" placeholder="lastname*">
+
+                </div>
+                <div class=" dr  d-md-flex justify-content-between gap-5 p-1 w-100">
+                    <!-- <label class="ps-5" for="email" class="label-control ">Email</label> -->
+                    <input class="bg-warning ps-1 w-50 border border-top-0 border-end-0 border-start-0" type="text"
+                        class="form-control" id="email" placeholder="email*">
+                    <!-- <label class="p-1 " for="name" class="label-control ">Telephone</label> -->
+                    <input
+                        class="bg-transparent p-1 w-50 border border-top-0 border-end-0 border-start-0 overflow-hidden"
+                        type="number" class="form-control" id="number" placeholder="telephone*">
+
+                </div>
+                <div class=" p-1 w-100">
+                    <!-- <label class="p-1">Message</label> -->
+                    <textarea class="bg-warning " cols="170" rows="4" placeholder="message here*"></textarea>
+
+                </div>
+                <div class="text-capitalize">
+                    <!-- <label class=""> Nationality</label> -->
+                    <select class="bg-warning w-100">
+                        <option class="bg-white" value="">----select nationality----- </option>
+                        <option class="bg-white" value="indian">indian</option>
+                        <option class="bg-white" value="american">american</option>
+                        <option class="bg-white" value="albania">albania</option>
+                        <option class="bg-white" value="afangatistan">afhanistan</option>
+
+                    </select>
+
+                </div>
+
+                <div class="m-3">
+                    <div class="d-md-flex ">
+                        <input class="p-5" type="checkbox">
+                        <label class="p-2 "> I have reviewed the L&T Technology Services Privacy Policy and agree to its
+                            terms.</label>
+                    </div>
+                    <p> By providing your contact details and clicking the button below, you authorize L&T Technology
+                        Services to save your
+                        contact details and send you updated case studies, white papers, events, webinars and other
+                        relevant
+                        information via
+                        email.</p>
+
+                </div>
+                <div class=" p-2 d-flex justify-content-around  border-dark w-100">
+                    <button
+                        class="  border border-2 text-align-center p-5  ps-2 pt-2 pe-2 pb-4 border-dark overflow-hidden bg-warning "
+                        type="submit">Send</button>
+                </div>
+            </form>
+        </section>
+        <section style=" background-color:darkblue  ;">
+            <div class="d-flex justify-content-around">
+                <div class="p-3">
+
+                    <h5 class="overflow-hidden text-white text-uppercase">industry</h5>
+                    <div class="text-warning">
+                        <p> transportation</p>
+                        <p> Industrial Products</p>
+                        <p> Plant Engineering</p>
+                        <p> semiconductor</p>
+                        <p> Media & Entertainment</p>
+                        <p> home appliances</p>
+                        <p> medical institutions</p>
+                        <p> communication</p>
+                        <p> Oil and Gas</p>
+                        <p> Software Products and Platforms</p>
+                    </div>
+                </div>
+                <div class="p-3">
+                    <div class="text-warning">
+                        <h5 class="overflow-hidden text-white text-uppercase">service</h5>
+                        <p>Product Engineering </p>
+                        <p>Manufacturing Engineering</p>
+                        <p>Operations Engineering</p>
+                        <p>Construction Consulting</p>
+
+                    </div>
+                </div>
+                <div class="p-3">
+                    <h5 class="overflow-hidden text-white text-uppercase">Solution</h5>
+                    <div class="text-warning">
+                        <p>FlyBoard</p>
+                        <p>i-BEMS</p>
+                        <p>nBOn</p>
+                        <p> UBIQWeise 2.0</p>
+                        <p> WagesApp</p>
+                        <p>AiKn&trade;</p>
+                        <p>Cogmation</p>
+                        <p>Semiconductor IP</p>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+        <section class=" bg-dark">
+            <div class="text-white d-flex">
+                <div class="p-5">
+                    <p>&copy; 2025 L&T Technology Services Limited. All Rights Reserved.</p>
+                </div>
+                <div class="d-flex p-5 text-capitalize ">
+                    <p class="b">Copyright & Terms of Use</p>
+                    <p class="b"> Policy</p>
+                    <p class="b"> Sitemap</p>
+                    <p class="b"> info@LTTS.com</p>
+                </div>
+                <div class="p-5">
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+
+
+</body>
+
+</html>
